@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>GLA University – 2FD Time Table (Sem III)</title>
+<style>
+  :root{
+    --ink:#1f2937;           /* text */
+    --muted:#6b7280;         /* subtext */
+    --line:#e5e7eb;          /* table grid */
+    --paper:#ffffff;         /* page */
+    --band:#f3f4f6;          /* header rows */
+    --lab:#fff8d6;           /* lab highlight */
+    --accent:#0ea5e9;        /* thin top bar */
+    --title:#111827;
+  }
+  *{box-sizing:border-box}
+  body{
+    margin:0; background:#f7f7f7; color:var(--ink);
+    font-family:system-ui,-apple-system,Segoe UI,Roboto,Inter,Arial,sans-serif;
+    line-height:1.35;
+  }
+  .page{
+    max-width:1100px; margin:32px auto; padding:24px 24px 32px;
+    background:var(--paper); border-radius:16px; box-shadow:0 8px 30px rgba(0,0,0,.06);
+    border:1px solid #f0f0f0;
+  }
+  .topbar{height:4px; background:var(--accent); border-radius:10px 10px 0 0; margin:-24px -24px 16px}
+  header h1{margin:.1rem 0 .2rem; font-size:22px; color:var(--title); letter-spacing:.2px}
+  header .sub{color:var(--muted); font-size:13px}
+  header .grid{
+    display:grid; grid-template-columns:repeat(4,1fr); gap:8px; margin-top:10px
+  }
+  header .card{
+    background:var(--band); padding:8px 10px; border-radius:10px; border:1px solid var(--line);
+    font-size:13px
+  }
+  header .label{display:block; font-weight:600; color:#374151; margin-bottom:2px}
+  table{
+    width:100%; border-collapse:collapse; margin-top:14px; table-layout:fixed;
+    border:1px solid var(--line); border-radius:12px; overflow:hidden
+  }
+  thead th{
+    background:var(--band); color:#374151; font-weight:700; font-size:13px; padding:10px 6px;
+    border-bottom:1px solid var(--line); text-align:center
+  }
+  tbody th{
+    background:var(--band); font-weight:700; font-size:13px; text-align:left; padding:10px;
+    border-right:1px solid var(--line); position:sticky; left:0
+  }
+  td{
+    border-left:1px solid var(--line); border-bottom:1px solid var(--line);
+    vertical-align:top; padding:8px 6px; font-size:12.5px; line-height:1.25;
+    height:64px;
+  }
+  td .subj{font-weight:700}
+  td .room{color:var(--muted); font-size:12px}
+  td.lab{background:var(--lab)}
+  .note{font-size:12px; color:var(--muted); margin-top:8px}
+  .footer{
+    display:flex; align-items:center; justify-content:space-between; gap:12px;
+    margin-top:14px; padding-top:12px; border-top:1px dashed var(--line)
+  }
+  .hours{font-weight:700}
+  .legend{display:flex; gap:10px; font-size:12px; color:var(--muted)}
+  .chip{display:inline-block; padding:2px 8px; border:1px solid var(--line); border-radius:999px; background:var(--lab); color:#7c6a00}
+  @media print{
+    body{background:#fff}
+    .page{box-shadow:none; border:none; margin:0; max-width:100%}
+    .topbar{display:none}
+  }
+</style>
+</head>
+<body>
+  <div class="page">
+    <div class="topbar"></div>
+    <header>
+      <h1>GLA UNIVERSITY, MATHURA</h1>
+      <div class="sub">Institute of Engineering &amp; Technology · Computer Engineering &amp; Applications · B.Tech</div>
+      <div class="grid">
+        <div class="card"><span class="label">Section</span> 2FD</div>
+        <div class="card"><span class="label">Semester</span> III (Odd)</div>
+        <div class="card"><span class="label">Session</span> 2025–2026</div>
+        <div class="card"><span class="label">Class Advisor</span> Dr. Neetu Agrawal (EC)</div>
+      </div>
+    </header>
+
+    <!-- TIME TABLE -->
+    <table id="timetable">
+      <thead>
+        <tr>
+          <th style="width:92px;text-align:left;">Day / Time</th>
+          <th>08:00–09:00</th>
+          <th>09:00–10:00</th>
+          <th>10:00–11:00</th>
+          <th>11:00–12:00</th>
+          <th>12:00–01:00</th>
+          <th>01:00–02:00</th>
+          <th>02:00–03:00</th>
+          <th>03:00–04:00</th>
+          <th>04:00–05:00</th>
+        </tr>
+      </thead>
+      <tbody>
+        <!-- Use <td class="lab"> for labs to get the yellow highlight -->
+        <tr>
+          <th>Monday</th>
+          <td><div class="subj">BCSC1002</div><div class="room">ABVIII-411</div></td>
+          <td><div class="subj">BCSC1002</div><div class="room">ABVIII-411</div></td>
+          <td><div class="subj">PCPH0001</div><div class="room">—</div></td>
+          <td><div class="subj">—</div></td>
+          <td></td>
+          <td><div class="subj">BCSC1003</div><div class="room">ABVIII-411</div></td>
+          <td><div class="subj">BCSC1001</div><div class="room">ABVIII-411</div></td>
+          <td><div class="subj">BCSC1001</div><div class="room">ABVIII-411</div></td>
+          <td><div class="subj">—</div></td>
+        </tr>
+
+        <tr>
+          <th>Tuesday</th>
+          <td class="lab"><div class="subj">Computer Org. Lab</div><div class="room">ABVIII-411</div></td>
+          <td class="lab"><div class="subj">Computer Org. Lab</div><div class="room">ABVIII-411</div></td>
+          <td><div class="subj">BCSC1010</div><div class="room">ABVIII-411</div></td>
+          <td><div class="subj">BCSC1005</div><div class="room">—</div></td>
+          <td></td>
+          <td><div class="subj">BCSC1003</div><div class="room">ABVIII-411</div></td>
+          <td><div class="subj">ABVIII-403</div><div class="room">—</div></td>
+          <td><div class="subj">BCSC1001</div><div class="room">ABVIII-411</div></td>
+          <td></td>
+        </tr>
+
+        <tr>
+          <th>Wednesday</th>
+          <td><div class="subj">BCSC1010</div><div class="room">—</div></td>
+          <td class="lab"><div class="subj">2FD/3C (Lab)</div><div class="room">AB-204</div></td>
+          <td class="lab"><div class="subj">2FD/BCSC0004 (Lab)</div><div class="room">AB-204</div></td>
+          <td><div class="subj">—</div></td>
+          <td></td>
+          <td><div class="subj">BCSC1003</div><div class="room">—</div></td>
+          <td class="lab"><div class="subj">2FD/BCSC1010 Lab</div><div class="room">—</div></td>
+          <td><div class="subj">ABVIII-411</div><div class="room">—</div></td>
+          <td><div class="subj">—</div></td>
+        </tr>
+
+        <tr>
+          <th>Thursday</th>
+          <td class="lab"><div class="subj">2FD/J-Lab ABII-5002</div><div class="room">—</div></td>
+          <td class="lab"><div class="subj">2FD/OS Lab ABII-5004</div><div class="room">—</div></td>
+          <td class="lab"><div class="subj">2FD/DS Lab ABII-5005</div><div class="room">—</div></td>
+          <td><div class="subj">BCSC1002</div><div class="room">ABVIII-411</div></td>
+          <td></td>
+          <td><div class="subj">—</div></td>
+          <td><div class="subj">BCSC1001</div><div class="room">ABVIII-411</div></td>
+          <td><div class="subj">BCSC1003</div><div class="room">ABVIII-411</div></td>
+          <td><div class="subj">—</div></td>
+        </tr>
+
+        <tr>
+          <th>Friday</th>
+          <td><div class="subj">—</div></td>
+          <td><div class="subj">BCSC1010</div><div class="room">ABVIII-411</div></td>
+          <td><div class="subj">BCSC0034</div><div class="room">ABVIII-411</div></td>
+          <td><div class="subj">—</div></td>
+          <td></td>
+          <td><div class="subj">BCSC0001</div><div class="room">ABVIII-411</div></td>
+          <td><div class="subj">BCSC0001</div><div class="room">ABVIII-411</div></td>
+          <td class="lab"><div class="subj">2FD/ABVIII-409 (Lab)</div><div class="room">—</div></td>
+          <td></td>
+        </tr>
+
+        <tr>
+          <th>Saturday</th>
+          <td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td>
+        </tr>
+      </tbody>
+    </table>
+
+    <div class="footer">
+      <div class="legend">
+        <span class="chip">Lab</span>
+        <span>Empty cells = no class</span>
+      </div>
+      <div class="hours">Total Class Hours (Mon–Sat): <span id="hours">0</span></div>
+    </div>
+
+    <div class="note">
+      Subjects (from sheet): BCSC0004 Computer Organization · BCSC1001 — · BCSC1003 Discrete Mathematics ·
+      BCSC1010 — · Labs (CO Lab, Programming/Frontend Lab, etc.).  
+      Replace “—” with the exact subject/room text you want shown.
+    </div>
+  </div>
+
+<script>
+  // Count non-empty teaching slots (any cell with visible text) as 1 hour each.
+  (function(){
+    const table = document.getElementById('timetable');
+    const tds = Array.from(table.querySelectorAll('tbody td'));
+    const count = tds.reduce((n, td)=>{
+      const txt = td.textContent.replace(/\s+/g,'').replace(/—/g,'');
+      return n + (txt.length ? 1 : 0);
+    }, 0);
+    document.getElementById('hours').textContent = count;
+  })();
+</script>
+</body>
+</html>
